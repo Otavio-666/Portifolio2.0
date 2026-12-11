@@ -1,136 +1,69 @@
 <!doctype html>
-<html lang="pt-br" data-bs-theme="light">
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Meu Portfólio</title>
-
+    <title>Otávio Ferraz</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-
-    <style>
-        :root {
-            --bs-primary: #6c5ce7;
-            --bs-primary-rgb: 108, 92, 231;
-            --bs-link-color: #6c5ce7;
-        }
-
-        body {
-            font-family: 'Poppins', sans-serif;
-        }
-
-        /* Botão principal com a minha cor */
-        .btn-primary {
-            --bs-btn-bg: #6c5ce7;
-            --bs-btn-border-color: #6c5ce7;
-            --bs-btn-hover-bg: #5646d4;
-            --bs-btn-hover-border-color: #5646d4;
-        }
-
-        .btn-outline-primary {
-            --bs-btn-color: #6c5ce7;
-            --bs-btn-border-color: #6c5ce7;
-            --bs-btn-hover-bg: #6c5ce7;
-            --bs-btn-hover-border-color: #6c5ce7;
-        }
-
-        .progress-bar {
-            background-color: #6c5ce7;
-        }
-
-        .badge-design {
-            background-color: #e84393;
-        }
-
-        .badge-backend {
-            background-color: #0984e3;
-        }
-
-        .badge-frontend {
-            background-color: #00b894;
-        }
-
-        .badge-outros {
-            background-color: #636e72;
-        }
-
-        .card-img-top {
-            height: 180px;
-            object-fit: cover;
-        }
-
-        .carousel-item img {
-            height: 350px;
-            object-fit: cover;
-        }
-
-        .text-justify {
-            text-align: justify;
-        }
-    </style>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
-    <!-- MENU -->
-    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm py-3 sticky-top">
+    <!-- Barra de Navegação -->
+
+    <nav class="navbar bg-light navbar-light navbar-expand-lg sticky-top">
+
         <div class="container">
-
-            <a class="navbar-brand fw-bold" href="#home">
-                <span class="text-primary">Otávio</span> Suptil Ferraz
-            </a>
-
-            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
+            <a href="" class="navbar-brand fw-bold"><span class="text-info">Otávio</span> Suptil Ferraz 2.0</a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu"><span
+                    class="navbar-toggler-icon"></span></button>
             <div class="collapse navbar-collapse" id="menu">
-                <ul class="navbar-nav ms-auto align-items-lg-center">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#trajetoria">Trajetória</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#interesses">Além da programação</a></li>
-                    <li class="nav-item ms-lg-2">
-                        <a class="btn btn-primary" href="#projetos">Projetos</a>
-                    </li>
-
-                    <!-- BOTÃO DO MODO ESCURO -->
-                    <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
-                        <button id="botaoTema" class="btn btn-outline-primary">🌙 Escuro</button>
-                    </li>
+                <ul class="navbar-nav ms-auto gap-4">
+                    <li class="nav-item"><a href="#" class="nav-link">Início</a></li>
+                    <li class="nav-item"><a href="#habilidades" class="nav-link">Minhas Habilidades</a></li>
+                    <li class="nav-item"><a href="#Time-Line" class="nav-link">Trajetória</a></li>
+                    <li class="nav-item"><a href="#sobre-mim" class="nav-link">Sobre mim</a></li>
+                    <li class="nav-item"><a href="#contato" class="nav-link">Contato</a></li>
+                    <li class="nav-item"><a href="#trabalhos" class="btn btn-primary">Ver projetos</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <!-- ================= APRESENTAÇÃO ================= -->
-    <section id="home" class="py-5">
+    <!-- Seção do Heroi -->
+
+    <section class="py-5 bg-light" id="inicio">
+
         <div class="container">
-            <div class="row align-items-center">
 
-                <div class="col-lg-6">
+            <div class="row pt-md-5 alight-items-end">
 
-                    <h1 class="display-4 fw-bold">
-                        Coisas que construí <span class="text-primary">enquanto aprendia!</span>
+                <div class="col-md-5 pb-5">
+                    <h1 class="display-3 fw-bold lh-1">
+                        Coisas que construi <span class="text-info">enquanto aprendia!</span>
                     </h1>
-                    <p class="lead mt-3">
-                        Sou estudante de Desenvolvimento de Sistemas no IFPR. Aqui estão alguns
-                        dos meus projetos.
-                    </p>
-                    <a class="btn btn-primary btn-lg" href="#projetos">Meus Projetos</a>
-                    <a class="btn btn-outline-primary btn-lg" href="#trajetoria">Quem sou eu?</a>
+
+                    <p class="lead mt-4"> Sou estudante de Desenvolvimento de Sistemas no IFPR . Aqui estão alguns dos
+                        meus
+                        projetos que desenvolvi ao longo do curso.</p>
+
+                    <div class="mt-5 d-flex gap-3 flex-wrap">
+                        <a class="btn btn-primary btn-lg px-4 " href="#trabalhos">Meus Projetos</a>
+                        <a class="btn btn-outline-primary btn-lg px-4" href="#sobre-mim">Quem sou eu?</a>
+                    </div>
                 </div>
 
-                <div class="col-lg-6 mt-4 mt-lg-0">
-                    <!-- EDITE AQUI: troque pela sua imagem -->
-                    <img src="https://placehold.co/600x400/6c5ce7/ffffff?text=Sua+imagem"
-                        class="img-fluid rounded-4 shadow" alt="Imagem principal">
+                <div class="col-lg-7">
+                    <img class="img-fluid"
+                        src="https://github-stats-terminal-style-five.vercel.app/api/stats?username=otavio-666&theme=TokyoGhoul&headerStyle=mac"
+                        alt="Detalhes do meu perfil do GitHub">
                 </div>
-
             </div>
+
         </div>
+
     </section>
 
     <!-- Seção de Estatísticas -->
@@ -142,21 +75,21 @@
 
                 <div class="col-6 col-md-3">
                     <h2 class="display-5 fw-bold text-primary">4+</h2>
-                    <p class="">Tecnologias Exploradas</p>
+                    <p>Tecnologias Exploradas</p>
                 </div>
 
                 <div class="col-6 col-md-3">
-                    <h2 class="display-5 fw-bold text-primary">4</h2>
-                    <p class="">Linguagens em aprendizado</p>
+                    <h2 class="display-5 fw-bold text-primary">3+</h2>
+                    <p>Linguagens em aprendizado</p>
                 </div>
 
                 <div class="col-6 col-md-3">
-                    <h2 class="display-5 fw-bold text-primary">18+</h2>
-                    <p class="">Projetos Desenvolvidos</p>
+                    <h2 class="display-5 fw-bold text-primary">23+</h2>
+                    <p>Projetos desenvolvidos</p>
                 </div>
                 <div class="col-6 col-md-3">
                     <h2 class="display-5 fw-bold text-primary">2+</h2>
-                    <p class="">Cursando Desenvolvimento Web</p>
+                    <p>Anos em atividades e desenvolvimento</p>
                 </div>
 
             </div>
@@ -164,61 +97,194 @@
 
     </section>
 
-    <!-- PROJETOS -->
-    <section id="projetos" class="py-5 bg-body-tertiary">
+    <!-- Trabalhos -->
+
+    <section class="py-5" id="trabalhos">
         <div class="container">
-            <h2 class="text-center fw-bold">O que eu desenvolvi</h2>
-            <p class="text-center text-secondary mb-5">Esses projetos refletem meu crescimento, aprendizado e dedicação durante meu aprendizado.</p>
-
-            <div class="row g-4 justify-content-center">
-
-                <!-- Para adicionar outro projeto, copie um bloco "col" inteiro -->
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm">
-                        <img src="assets/img/pokemon.webp" class="card-img-top" alt="Projeto 1">
-                        <div class="card-body">
-                            <h5 class="card-title">Pokedex</h5>
-                            <p class="card-text text-justify ">Desenvolvimento de uma Pokédex web interativa usando HTML semântico, CSS (Flexbox, estilos e hover) e JavaScript para manipular o DOM, consumir dados JSON de uma API REST com fetch/async/await e tratar erros de busca ou rede.</p>
-                            <a href="https://github.com/Otavio-666/Pokedex" class="btn btn-primary" target="_blank">Ver
-                                projeto</a>
-                            <a href="https://otavio-666.github.io/Pokedex/" class="btn btn-outline-primary"
-                                target="_blank">Ver site</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-md-6 col-lg-4">
-                    <div class="card h-100 shadow-sm">
-                        <img src="assets/img/LogoParqueTec.png" class="card-img-top" alt="Projeto 2">
-                        <div class="card-body">
-                            <h5 class="card-title">Parquetec</h5>
-                            <p class="card-text text-justify">Réplica acadêmica do site do Parquetec desenvolvida
-                                no IFPR – Campus Foz do Iguaçu com foco em práticas de desenvolvimento web (HTML e CSS),
-                                criada com objetivos acadêmico.</p>
-                            <a href="https://github.com/Otavio-666/ParqueTec" class="btn btn-primary"
-                                target="_blank">Ver projeto</a>
-                            <a href="https://otavio-666.github.io/ParqueTec/" class="btn btn-outline-primary"
-                                target="_blank">Ver site</a>
-                        </div>
-                    </div>
-                </div>
-
+            <div class="text-center">
+                <h2 class="display-5 fw-bold titulo-secao">O que eu desenvolvi</h2>
+                <p class="text-secondary lead">Projetos acadêmicos,feitos do zero, durante as aulas - Com muitos erros,
+                    acertos e muita aprendizagem.</p>
             </div>
+            <!-- CARDS -->
+            <div class="row">
+                <!-- Projeto 1 -->
+                <div class="col-md-6 col-lg-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-2010/Trabalho-Jeff" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-info mb-3">Frontend</span>
+                            <span class="badge rounded-pill text-bg-success mb-3">Portfólio</span>
+
+                            <h4 class="card-title fw-bold">Meu primeiro portfólio</h4>
+                            <p class="card-text text-secondary my-4">Meu primeiro portfólio desenvolvido com html e css
+                                durante o 1º Bimestre.</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://otavio-2010.github.io/Trabalho-Jeff/index.html" target="_blank"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+                                <a href="https://github.com/Otavio-2010/Trabalho-Jeff" target="_blank"
+                                    class="btn btn-outline-dark">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Projeto 2 -->
+                <div class="col-md-6 col-lg-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-666/ParqueTec" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-info mb-3">Frontend</span>
+                            <span class="badge rounded-pill text-bg-warning mb-3">Design</span>
+                            <span class="badge rounded-pill text-bg-danger mb-3">Layouts</span>
+
+                            <h4 class="card-title fw-bold">Clone Site Itaipu</h4>
+                            <p class="card-text text-secondary my-4">Trabalho de recriar o layout do site do Itaipu
+                                Parquetec para consolidar o conhecimento de css.</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://otavio-666.github.io/ParqueTec/" target="_blank"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+                                <a href="https://github.com/Otavio-666/ParqueTec" target="_blank"
+                                    class="btn btn-outline-dark">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Projeto 3 -->
+                <div class="col-md-6 col-lg-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-2010/Formulario" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-info mb-3">Frontend</span>
+
+                            <h4 class="card-title fw-bold">Formulário</h4>
+                            <p class="card-text text-secondary my-4">Trabalho de criar um formulário para praticar o
+                                conceito aprendido envolvendo formulários.</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://otavio-2010.github.io/Formulario/" target="_blank"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+                                <a href="https://github.com/Otavio-2010/Formulario" target="_blank"
+                                    class="btn btn-outline-dark">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Projeto 4 -->
+                <div class="col-md-6 col-lg-4 mt-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-666/Pokedex" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-info mb-3">Frontend</span>
+                            <span class="badge rounded-pill text-bg-success mb-3">Javascript</span>
+                            <span class="badge rounded-pill text-bg-warning mb-3">API</span>
+
+                            <h4 class="card-title fw-bold">Pokedex usando API</h4>
+                            <p class="card-text text-secondary my-4">Trabalho desenvolvido para praticar o uso de APIs
+                                com JavaScript e leitura de JSON.</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://otavio-666.github.io/Pokedex/" target="_blank"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+                                <a href="https://github.com/Otavio-666/Pokedex" target="_blank"
+                                    class="btn btn-outline-dark">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Projeto 5 -->
+                <div class="col-md-6 col-lg-4 mt-lg-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-2010/Politico" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-info mb-3">frontend</span>
+
+                            <h4 class="card-title fw-bold">Site de Campanha politica</h4>
+                            <p class="card-text text-secondary my-4">Esse projeto foi desenvolvido para praticar os
+                                conceitos de HTML e CSS aprendidos durante as aulas.</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://otavio-2010.github.io/Politico/" target="_blank"
+                                    class="btn btn-primary flex-fill">Ver site</a>
+                                <a href="https://github.com/Otavio-2010/Politico" target="_blank"
+                                    class="btn btn-outline-dark">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Projeto 6 -->
+                <div class="col-md-6 col-lg-4 mt-4"> <!-- BREAKPOINTS -->
+                    <div class="card">
+                        <img src="http://opengraph.githubassets.com/1/Otavio-666/PersistenciaDeDados"
+                            class="card-img-top" alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill bg-dark mb-3">Backend</span>
+                            <span class="badge rounded-pill text-bg-primary mb-3">PHP</span>
+
+                            <h4 class="card-title fw-bold">Jujutsu Kaisen</h4>
+                            <p class="card-text text-secondary mt-2">Aplicação em PHP desenvolvida para praticar os
+                                conceitos de persistência de dados e os demais conceitos aprendidos durante o
+                                ano(herança, polimorfismo, etc.)</p>
+
+                            <div class="d-flex gap-3">
+                                <a href="https://github.com/Otavio-666/PersistenciaDeDados" target="_blank"
+                                    class="btn btn-outline-dark flex-fill">Github</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <p class="text-center mt-5 small">Possuo duas contas por acabei perdendo a minha principal(Otavio-2010),
+                    e estou utilizando a secundária(Otavio-666) para compartilhar meus projetos.</p>
+            </div>
+
         </div>
+
     </section>
 
-    <!-- MINHAS HABILIDADES -->
-    <section id="habilidades" class="py-5">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-5">Minhas habilidades</h2>
+    <!-- Habilidades -->
 
-            <!--
-              Cada habilidade é uma coluna (col-md-6 col-lg-4):
-              celular = 1 por linha, tablet = 2, computador = 3.
-              Para mudar o nível: altere o "width" (ex.: 70%).
-              Para mudar a categoria: troque o texto e a classe
-              (badge-design, badge-backend, badge-frontend ou badge-outros).
-            -->
+    <section class="pt-0 pb-5" id="habilidades">
+        <div class="container">
+            <h2 class=" display-5 text-center fw-bold mb-5 titulo-secao">Minhas habilidades</h2>
+
             <div class="row g-4">
 
                 <div class="col-md-6 col-lg-4">
@@ -291,184 +357,110 @@
         </div>
     </section>
 
-    <!-- MINHA TRAJETÓRIA -->
-    <section id="trajetoria" class="py-5 bg-body-tertiary">
+    <!-- Time Line -->
+
+    <section id="Time-Line" class="py-5 secao-alt">
         <div class="container">
-            <h2 class="text-center fw-bold mb-5">Minha trajetória</h2>
+            <div class="text-center mb-5">
+                <h2 class="display-5 titulo-secao">Minha trajetória</h2>
+            </div>
 
             <div class="row justify-content-center">
                 <div class="col-lg-8">
+                    <div class="timeline">
 
-                    <!-- EDITE AQUI: data, título e descrição de cada acontecimento -->
-                    <div class="card mb-3 shadow-sm">
-                        <div class="card-body">
-                            <h6 class="text-secondary">Mês/Ano</h6>
-                            <h5 class="card-title">Ingresso no IFPR</h5>
-                            <p class="card-text">Escreva aqui como foi o começo do curso.</p>
+                        <div class="timeline-item">
+                            <div class="card">
+                                <div class="card-body">
+                                    <span class="badge text-bg-secondary mb-2">03/2025</span>
+                                    <h5 class="card-title">Ingresso no IFPR</h5>
+                                    <p class="card-text text-secondary mb-0">Eu ingressei no Instituto Federal do Paraná
+                                        em 2025, foi algo muito importante para mim, pois abriu novas oportunidades na
+                                        minha carreira.</p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="card mb-3 shadow-sm">
-                        <div class="card-body">
-                            <h6 class="text-secondary">Mês/Ano</h6>
-                            <h5 class="card-title">Meu primeiro projeto</h5>
-                            <p class="card-text">Conte sobre o primeiro projeto que você fez.</p>
+                        <div class="timeline-item">
+                            <div class="card">
+                                <div class="card-body">
+                                    <span class="badge text-bg-secondary mb-2">10/2025</span>
+                                    <h5 class="card-title">Minha primeira viagem</h5>
+                                    <p class="card-text text-secondary mb-0">Minha primeira viagem para um campeonato de
+                                        robótica foi em Campo Largo - PR, e foi uma experiência incrível! Nunca tinha
+                                        participado de uma competição antes e ainda pude conhecer muita gente nova.
+                                        Junto com o meu time, conquistei o 4º lugar — um resultado excelente para a
+                                        primeira vez. Espero participar muitas outras vezes e, na próxima, trazer o
+                                        primeiro lugar!</p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <div class="card mb-3 shadow-sm">
-                        <div class="card-body">
-                            <h6 class="text-secondary">Mês/Ano</h6>
-                            <h5 class="card-title">Evento, curso ou competição</h5>
-                            <p class="card-text">Conte sobre algo de que você participou.</p>
+                        <div class="timeline-item">
+                            <div class="card">
+                                <div class="card-body">
+                                    <span class="badge text-bg-secondary mb-2">11/2025</span>
+                                    <h5 class="card-title">Bolsa de Estudos</h5>
+                                    <p class="card-text text-secondary mb-0">Eu consegui a minha primeira bolsa de
+                                        estudos, o que foi algo muito legal, pois eu já tinha interesse em conquistar
+                                        uma oportunidade como essa. A bolsa foi na área de Química e Biologia; embora
+                                        tenha fugido um pouco da minha área principal de estudos, eu tinha um grande
+                                        interesse nesses temas, então foi uma experiência incrível.
+
+                                        Nesse projeto, desenvolvi um modelo de neurônio adaptado para pessoas cegas ou
+                                        com deficiência visual e, na área de Química, uma tabela periódica voltada para
+                                        o mesmo público. Apresentei ambos os trabalhos no IFTech em 2026, um evento do
+                                        próprio
+                                        IFPR onde expomos os projetos desenvolvidos durante o ano para serem avaliados,
+                                        e os melhores conquistam uma vaga para o SEPIN (evento que reúne os Institutos
+                                        Federais de todo o Paraná). Infelizmente não consegui passar para a etapa
+                                        estadual, mas apresentar foi uma experiência enriquecedora: recebemos excelentes
+                                        avaliações nos dois projetos e várias sugestões do que podemos melhorar.
+                                        Participar dessa bolsa foi algo realmente marcante! </p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
-                    <!-- MAIS RECENTE: borda colorida e sombra maior para destacar -->
-                    <div class="card mb-3 border-primary border-3 shadow">
-                        <div class="card-body">
-                            <span class="badge text-bg-warning mb-2">⭐ Mais recente</span>
-                            <h6 class="text-primary">Mês/Ano</h6>
-                            <h5 class="card-title">Portfólio 2.0</h5>
-                            <p class="card-text">Escreva aqui o seu acontecimento mais recente.</p>
+                        <div class="timeline-item">
+                            <div class="card">
+                                <div class="card-body">
+                                    <span class="badge text-bg-secondary mb-2">03/2026</span>
+                                    <h5 class="card-title">Primeiro portfólio</h5>
+                                    <p class="card-text text-secondary mb-0">Meu primeiro portfólio foi desenvolvido
+                                        com HTML e CSS. Foi uma experiência muito nova para mim, pois era a primeira vez
+                                        que eu criava um site. Apesar de ser um projeto simples, acabou sendo um pouco
+                                        desafiador por conta do CSS, uma ferramenta com a qual ainda tenho bastante
+                                        dificuldade. No entanto, no final, consegui desenvolver um site funcional e que
+                                        me deu muito orgulho!</p>
+                                </div>
+                            </div>
                         </div>
-                    </div>
 
+                        <div class="timeline-item recente">
+                            <div class="card">
+                                <div class="card-body">
+                                    <span class="badge bg-primary mb-2">12/2026</span>
+                                    <h5 class="card-title">Reformulação do portfólio 2.0</h5>
+                                    <p class="card-text mb-0">Reformulei totalmente o meu portfólio, atualizando o
+                                        design e adicionando novos recursos que aprendi durante o ano, agora utilizando
+                                        Bootstrap. Comparar a minha primeira versão com a atual me mostra o quanto eu
+                                        evoluí. Consegui melhorar bastante no CSS — algo que eu achava que não seria
+                                        capaz, pois tive muita dificuldade no início e não é a minha parte favorita, mas
+                                        sei que é essencial. Por isso, me dediquei e hoje já tenho bem menos trabalho na
+                                        hora de estilizar do que no começo ou no meio do ano. Atualmente, estou focado
+                                        em aprender Bootstrap, uma ferramenta que vai facilitar muito o meu processo ao
+                                        agilizar a parte do CSS.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= ALÉM DA PROGRAMAÇÃO ================= -->
-    <section id="interesses" class="py-5">
-        <div class="container">
-            <h2 class="text-center fw-bold mb-5">Além da programação</h2>
-
-            <!-- 1 por linha no celular, 2 no tablet, 4 no computador -->
-            <div class="row g-4">
-
-                <div class="col-sm-6 col-lg-3">
-                    <div class="card h-100 shadow-sm">
-                        <img src="https://placehold.co/500x400/6c5ce7/ffffff?text=Games" class="card-img-top"
-                            alt="Games">
-                        <div class="card-body">
-                            <h5 class="card-title">Games</h5>
-                            <p class="card-text">Escreva por que você gosta.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-sm-6 col-lg-3">
-                    <div class="card h-100 shadow-sm">
-                        <img src="https://placehold.co/500x400/00b894/ffffff?text=Musica" class="card-img-top"
-                            alt="Música">
-                        <div class="card-body">
-                            <h5 class="card-title">Música</h5>
-                            <p class="card-text">Escreva por que você gosta.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-sm-6 col-lg-3">
-                    <div class="card h-100 shadow-sm">
-                        <img src="https://placehold.co/500x400/e84393/ffffff?text=Esportes" class="card-img-top"
-                            alt="Esportes">
-                        <div class="card-body">
-                            <h5 class="card-title">Esportes</h5>
-                            <p class="card-text">Escreva por que você gosta.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="col-sm-6 col-lg-3">
-                    <div class="card h-100 shadow-sm">
-                        <img src="https://placehold.co/500x400/fdcb6e/000000?text=Viagens" class="card-img-top"
-                            alt="Viagens">
-                        <div class="card-body">
-                            <h5 class="card-title">Viagens</h5>
-                            <p class="card-text">Escreva por que você gosta.</p>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-            <h3 class="text-center mt-5 mb-4">Meu álbum</h3>
-
-            <div id="album" class="carousel slide" data-bs-ride="carousel">
-                <div class="carousel-inner rounded-4 shadow">
-
-                    <div class="carousel-item active">
-                        <img src="https://placehold.co/1200x500/6c5ce7/ffffff?text=Games" class="d-block w-100"
-                            alt="Games">
-                        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
-                            <h5>Games</h5>
-                        </div>
-                    </div>
-
-                    <div class="carousel-item">
-                        <img src="https://placehold.co/1200x500/00b894/ffffff?text=Musica" class="d-block w-100"
-                            alt="Música">
-                        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
-                            <h5>Música</h5>
-                        </div>
-                    </div>
-
-                    <div class="carousel-item">
-                        <img src="https://placehold.co/1200x500/e84393/ffffff?text=Esportes" class="d-block w-100"
-                            alt="Esportes">
-                        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
-                            <h5>Esportes</h5>
-                        </div>
-                    </div>
-
-                    <div class="carousel-item">
-                        <img src="https://placehold.co/1200x500/fdcb6e/000000?text=Viagens" class="d-block w-100"
-                            alt="Viagens">
-                        <div class="carousel-caption bg-dark bg-opacity-50 rounded">
-                            <h5>Viagens</h5>
-                        </div>
-                    </div>
-
-                </div>
-
-                <button class="carousel-control-prev" type="button" data-bs-target="#album" data-bs-slide="prev">
-                    <span class="carousel-control-prev-icon"></span>
-                </button>
-                <button class="carousel-control-next" type="button" data-bs-target="#album" data-bs-slide="next">
-                    <span class="carousel-control-next-icon"></span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- ================= RODAPÉ ================= -->
-    <footer class="py-4 text-center bg-body-tertiary">
-        <!-- EDITE AQUI: seu nome e seus links -->
-        <p class="mb-1">© 2026 Seu Nome</p>
-        <a href="https://github.com/">GitHub</a> |
-        <a href="https://linkedin.com/">LinkedIn</a> |
-        <a href="mailto:seuemail@exemplo.com">E-mail</a>
-    </footer>
-
-    <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- ================= MODO ESCURO ================= -->
-    <script>
-        const html = document.documentElement;
-        const botao = document.getElementById("botaoTema");
-
-        // Quando clicar no botão, troca entre claro e escuro
-        botao.addEventListener("click", function () {
-            if (html.getAttribute("data-bs-theme") === "light") {
-                html.setAttribute("data-bs-theme", "dark");
-                botao.textContent = "☀️ Claro";
-            } else {
-                html.setAttribute("data-bs-theme", "light");
-                botao.textContent = "🌙 Escuro";
-            }
-        });
-    </script>
 
 </body>
 

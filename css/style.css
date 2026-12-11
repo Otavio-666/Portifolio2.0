@@ -1,0 +1,121 @@
+:root {
+    --cor-primaria: #07b7ec;
+    --cor-secundaria: #00b894;
+    --fundo-pagina: #f4f3fa;
+    --fundo-secao-alt: #edeafc;
+    --fundo-card: #ffffff;
+    --texto-suave: #6b6880;
+    --raio: 1rem;
+    --sombra: 0 .5rem 1.25rem rgba(108, 92, 231, .15);
+    --sombra-forte: 0 .75rem 2rem rgba(108, 92, 231, .3);
+}
+
+.badge-design {
+    background-color: #e84393;
+}
+
+.badge-backend {
+    background-color: #0984e3;
+}
+
+.badge-frontend {
+    background-color: #00b894;
+}
+
+.badge-outros {
+    background-color: #636e72;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--fundo-pagina);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Poppins', sans-serif;
+}
+
+.secao-alt {
+    background-color: var(--fundo-secao-alt);
+}
+
+.titulo-secao {
+    font-weight: 800;
+}
+
+.titulo-secao::after {
+    content: "";
+    display: block;
+    width: 4rem;
+    height: .3rem;
+    margin: .75rem auto 0;
+    border-radius: 1rem;
+    background: var(--cor-secundaria);
+}
+
+.card {
+    --bs-card-bg: var(--fundo-card);
+    --bs-card-border-radius: var(--raio);
+    --bs-card-border-color: transparent;
+    box-shadow: var(--sombra);
+    transition: transform .25s, box-shadow .25s;
+}
+
+.card:hover {
+    transform: translateY(-.35rem);
+    box-shadow: var(--sombra-forte);
+}
+
+/* Linha vertical da timeline */
+.timeline {
+    position: relative;
+    padding-left: 2.5rem;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: .6rem;
+    top: 0;
+    bottom: 0;
+    width: .25rem;
+    border-radius: 1rem;
+    background: var(--cor-primaria);
+    opacity: .35;
+}
+
+/* Cada acontecimento */
+.timeline-item {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+/* Bolinha ao lado do card */
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -2.5rem;
+    top: 1.5rem;
+    width: 1.4rem;
+    height: 1.4rem;
+    border-radius: 50%;
+    background: var(--fundo-pagina);
+    border: .3rem solid var(--cor-primaria);
+}
+
+/* Acontecimento mais recente em destaque */
+.timeline-item.recente .card {
+    border: 2px solid var(--cor-primaria);
+    box-shadow: var(--sombra-forte);
+}
+
+.timeline-item.recente::before {
+    background: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+    box-shadow: 0 0 0 .4rem rgba(0, 184, 148, .25);
+}
