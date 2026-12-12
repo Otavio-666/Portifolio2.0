@@ -4,26 +4,67 @@
     --fundo-pagina: #f4f3fa;
     --fundo-secao-alt: #edeafc;
     --fundo-card: #ffffff;
-    --texto-suave: #6b6880;
     --raio: 1rem;
     --sombra: 0 .5rem 1.25rem rgba(108, 92, 231, .15);
     --sombra-forte: 0 .75rem 2rem rgba(108, 92, 231, .3);
+
+    --bs-primary: var(--cor-primaria);
+    --bs-primary-rgb: 7, 183, 236;
+    --bs-info: var(--cor-primaria);
+    --bs-info-rgb: 7, 183, 236;
+    --bs-link-color: #0590b9;
+    --bs-link-color-rgb: 5, 144, 185;
+    --bs-link-hover-color: #046a8a;
 }
 
-.badge-design {
-    background-color: #e84393;
+[data-bs-theme="dark"] {
+    --fundo-pagina: #12121a;
+    --fundo-secao-alt: #1a1a26;
+    --fundo-card: #1e1e2c;
+    --sombra: 0 .5rem 1.25rem rgba(0, 0, 0, .4);
+    --sombra-forte: 0 .75rem 2rem rgba(0, 0, 0, .6);
+    --bs-link-color: #4cd3f7;
+    --bs-link-color-rgb: 76, 211, 247;
+    --bs-link-hover-color: #8fe3fa;
 }
 
-.badge-backend {
-    background-color: #0984e3;
+[data-bs-theme="dark"] .btn-outline-primary {
+    --bs-btn-color: #4cd3f7;
 }
 
-.badge-frontend {
-    background-color: #00b894;
+[data-bs-theme="dark"] .badge-backend {
+    background-color: #3d3d52;
 }
 
-.badge-outros {
-    background-color: #636e72;
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-color: #fff;
+    --bs-btn-hover-bg: #0596c2;
+    --bs-btn-hover-border-color: #0596c2;
+    --bs-btn-active-bg: #047ea6;
+    --bs-btn-active-border-color: #047ea6;
+    border-radius: .6rem;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #0590b9;
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria);
+    --bs-btn-hover-border-color: var(--cor-primaria);
+    --bs-btn-hover-color: #fff;
+    border-radius: .6rem;
+}
+
+.progress {
+    --bs-progress-bar-bg: var(--cor-primaria);
+    --bs-progress-height: 1.1rem;
+    --bs-progress-border-radius: 1rem;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
 }
 
 body {
@@ -31,12 +72,7 @@ body {
     background-color: var(--fundo-pagina);
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+h1, h2, h3, h4, h5, h6 {
     font-family: 'Poppins', sans-serif;
 }
 
@@ -71,7 +107,50 @@ h6 {
     box-shadow: var(--sombra-forte);
 }
 
-/* Linha vertical da timeline */
+.card-estatico:hover {
+    transform: none;
+}
+
+.badge-design   { background-color: #e84393; }
+.badge-backend  { background-color: #0a0a0a; }
+.badge-frontend { background-color: #00b894; }
+.badge-outros   { background-color: #636e72; }
+
+.foto-perfil {
+    width: 190px;
+    height: 190px;
+    object-fit: cover;
+    object-position: 50% 35%;
+}
+
+.carrossel-img {
+    height: 450px;
+    object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+    .carrossel-img {
+        height: 260px;
+    }
+}
+
+.interesse-img {
+    width: 100%;
+    height: 200px;
+    border-radius: var(--raio) var(--raio) 0 0;
+    object-fit: cover;
+}
+
+.footer-links a {
+    color: #fff;
+    font-size: 1.5rem;
+    transition: color .2s;
+}
+
+.footer-links a:hover {
+    color: var(--cor-primaria);
+}
+
 .timeline {
     position: relative;
     padding-left: 2.5rem;
@@ -89,13 +168,11 @@ h6 {
     opacity: .35;
 }
 
-/* Cada acontecimento */
 .timeline-item {
     position: relative;
     margin-bottom: 2rem;
 }
 
-/* Bolinha ao lado do card */
 .timeline-item::before {
     content: "";
     position: absolute;
@@ -108,7 +185,6 @@ h6 {
     border: .3rem solid var(--cor-primaria);
 }
 
-/* Acontecimento mais recente em destaque */
 .timeline-item.recente .card {
     border: 2px solid var(--cor-primaria);
     box-shadow: var(--sombra-forte);
